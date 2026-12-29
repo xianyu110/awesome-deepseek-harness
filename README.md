@@ -34,6 +34,7 @@
 - [dsh-vision-toolkit](https://github.com/xianyu110/dsh-vision-toolkit) - 图片问答、长截图 OCR、UI 还原和 GUI 自动化。
 - [modsearch](https://github.com/xianyu110/modsearch) - Web / X 搜索和结构化引用。[官网](https://liustack.dev)
 - [dsh-browser](https://github.com/xianyu110/dsh-browser) - 让 DSH 直接操作浏览器的 Chrome 侧栏插件。
+- [DSH Explore](https://github.com/beacon-ai-labs/dsh-explore) - 在对话里搜索互动作品，在侧栏试玩游戏、3D 场景与图表，支持改编的作品可生成带作者和出处的提示词草稿。[官网](https://dshapp.ai/)
 
 ### 工作流与开发集成
 - [dhicoc/dsh-reverse-skill](https://github.com/dhicoc/dsh-reverse-skill) - 完整 reverse-skill（85 个 SKILL.md）的 DeepSeek Harness 插件：逆向工程、授权渗透测试与安全研究的技能路由包。Install: `dsh plugin add github:dhicoc/dsh-reverse-skill`
